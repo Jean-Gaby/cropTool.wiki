@@ -4,5 +4,6 @@ To do list:\
 -Solve resolutions bugs\
 -errors management\
 -make tutorial
+-add window's title
 
 
