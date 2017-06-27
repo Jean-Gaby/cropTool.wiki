@@ -1,10 +1,10 @@
 Welcome to the cropTool wiki!
 
 To do list:\
--Solve resolutions bugs\
--errors management\
--make tutorial
--add window's title
+
+-errors management (folder selection)\
+-make tutorials for using and installation
+
 
 pip install Pillow
 
