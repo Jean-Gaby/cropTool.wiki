@@ -2,7 +2,7 @@
 
 ***
 
-##  Installation for Ubuntu:
+##  Installation for Ubuntu: (BUG FOR NOW)
 
 1)Install python3:\
 `sudo apt-get install python3`
