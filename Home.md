@@ -1,5 +1,21 @@
 Welcome to the cropTool wiki!
 
+***
+
+Installation for Ubuntu:
+1)Install python3:
+sudo apt-get install python3
+
+2)Install Tkinter:
+sudo apt-get install python3-tk
+
+Launch vFMCT.py:
+python3 vFMCT.py
+
+***
+
+
+
 To do list:\
 
 -errors management (folder selection)\
