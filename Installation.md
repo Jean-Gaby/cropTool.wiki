@@ -31,7 +31,7 @@ Available here: https://www.python.org/downloads/release/python-361/\
 **To avoid you search to long here is a direct link:** 
 [LINK](https://www.python.org/downloads/release/python-361/)
 
-2)Install PIL:\
+2)Install PIL:
 
 `pip install pillow`
 
@@ -39,8 +39,3 @@ Available here: https://www.python.org/downloads/release/python-361/\
 Launch vFMCT.py:\
 `python3 vFMCT.py` or Double clik on the file.
 
-***
-
-https://www.python.org/downloads/release/python-361/
-
-master>pip install pillow
