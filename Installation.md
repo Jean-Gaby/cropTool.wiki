@@ -20,18 +20,24 @@ Launch vFMCT.py:\
 ##  Installation for Windows:
 
 1)Install python3:
-Windows x86-64 executable installer
-[Files](https://www.python.org/downloads/release/python-361/)
 
-https://www.python.org
+For this you need to download the installer on the site https://www.python.org.\
+You need this version:\
+> Windows x86-64 executable installer\
 
-[Files](https://www.python.org/ftp/python/3.6.1/python-3.6.1-amd64.exe)
+Available here: https://www.python.org/downloads/release/python-361/\
+
+
+**To avoid you search to long here is a direct link:** 
+[LINK](https://www.python.org/downloads/release/python-361/)
+
 2)Install PIL:\
-pip install pillow
+
+`pip install pillow`
 
 
 Launch vFMCT.py:\
-`python3 vFMCT.py`
+`python3 vFMCT.py` or Double clik on the file.
 
 ***
 
