@@ -1,5 +1,7 @@
-Here is a tutorial to install the cropTool
+Here is a tutorial to install the cropTool.
+
 ***
+
 ##  Installation for Ubuntu:
 Open Terminal:\
 For this you can use the shortcut `Ctrl+Alt+T` or find on the icon: `>_`
