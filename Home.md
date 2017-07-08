@@ -19,4 +19,3 @@ Crop Tool is a tool for making image data bank. It allows you to cut parts of im
 
 **To do list for developers:**\
 -Multiple annotations\
--Add jpeg format support
